@@ -7,3 +7,4 @@
 - `videos[].id`: the 11-character YouTube id. `type`: `video` or `short`.
 - `videos[].dates`: list of `MM-DD` days it appears on (e.g. `["01-26"]`).
 - `duration`, `lang`, `order` are optional (`order`: lower shows first).
+- `videos[].visible`: `true` to show, `false` to hide (e.g. video removed from YouTube, or skip for now). Required: entries without `"visible": true` are not shown.

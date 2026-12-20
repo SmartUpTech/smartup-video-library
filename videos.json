@@ -1,10 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-19T10:30:00Z",
   "channel": "",
   "videos": [
     {
       "id": "_n5tLPqyxOE",
+      "visible": true,
       "type": "video",
       "title": "Today in history",
       "dates": ["12-19"],
