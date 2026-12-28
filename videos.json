@@ -4,18 +4,6 @@
   "channel": "",
   "videos": [
     {
-      "id": "_n5tLPqyxOE",
-      "visible": true,
-      "type": "video",
-      "title": "Today in history",
-      "dates": [
-        "12-19"
-      ],
-      "duration": "",
-      "lang": "en",
-      "order": 1
-    },
-    {
       "id": "5EId4E2GBMw",
       "visible": true,
       "type": "video",
